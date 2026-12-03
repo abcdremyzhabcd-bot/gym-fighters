@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="252" viewBox="0 0 150 252">
+  <defs>
+    <clipPath id="back"><rect x="8" y="5" width="133" height="238" rx="19"/></clipPath>
+    <g id="optic"><circle r="11.4" fill="#212531" stroke="#fcdbad" stroke-width="1.7"/><circle r="7.6" fill="#111622" stroke="#525d70" stroke-width="1.6"/><circle cx="-2.4" cy="-3" r="2.4" fill="#cadde5"/></g>
+  </defs>
+  <rect x="3" y="5" width="144" height="245" rx="23" fill="#785747" stroke="#30242c" stroke-width="5"/>
+  <rect x="8" y="4" width="133" height="238" rx="19" fill="#eabe90" stroke="#fff0d4" stroke-width="3"/>
+  <g clip-path="url(#back)">
+    <path fill="#f5d8ad" d="M0 0h153v37L-9 167z"/><path fill="#ecc99f" d="m1 199 151-116v19L0 218z"/>
+    <path d="M16 70v141q0 20 16 23" fill="none" stroke="#fae2bf" stroke-width="2.6"/>
+  </g>
+  <rect x="15" y="13" width="58" height="58" rx="13" fill="#a78163" stroke="#665447" stroke-width="2"/>
+  <rect x="16" y="12" width="55" height="56" rx="12" fill="#dbb58c"/>
+  <use href="#optic" x="32" y="28"/><use href="#optic" x="32" y="54"/><use href="#optic" x="57" y="41"/>
+  <circle cx="57" cy="21" r="5" fill="#fff2c9" stroke="#927a61"/><circle cx="57" cy="60" r="3.7" fill="#4a4645"/>
+  <path transform="translate(48 105) scale(2.23)" fill="#36303a" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/>
+  <path d="M143 80v36 M9 74v13 M9 96v21" fill="none" stroke="#544340" stroke-width="3" stroke-linecap="round"/>
+</svg>

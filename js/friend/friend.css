@@ -1,0 +1,32 @@
+.friend-entry,.friend-room button,.friend-room select,.friend-sound{font:inherit;cursor:pointer}
+.friend-entry,.friend-room button,.friend-sound{border:1px solid #796b51;color:#fff2d9;background:#302f29;padding:7px 13px;border-radius:6px;font-weight:750}
+.friend-entry{font-size:13px;margin-right:auto}.friend-room[hidden],.friend-room [hidden],.friend-sound[hidden]{display:none!important}
+.friend-room{position:fixed;inset:0;z-index:100;background:#141916f7;color:#f3ebd9;display:grid;place-items:center;padding:10px;overflow:auto}
+.friend-box{width:min(550px,96%);margin:auto;padding:clamp(14px,3vh,26px);border:1px solid #655944;border-top:4px solid #dd714a;border-radius:7px;background:#202521;font:15px/1.4 system-ui}
+.friend-box h2{font-size:clamp(20px,4vh,28px);margin:0}.friend-box p{margin:.55em 0}.friend-box label{display:block;color:#d2c4ab;margin:7px 0}
+.friend-box select,.friend-box input{font:inherit;padding:5px;background:#131916;color:#fff3db;border:1px solid #766d5d;border-radius:4px;max-width:100%}
+.friend-box input{width:100%;font-size:12px}.friend-box button{margin:4px 4px 0 0}.friend-box button.primary{background:#d36541;color:#140f0c;border-color:#e5946e}
+.friend-box button:disabled{opacity:.45;cursor:default}.friend-box small{display:block;font-size:12px;color:#c5bba9;margin-top:6px}
+.friend-room-status{font-weight:650;color:#ffcc84}.friend-room-active .touch-side110,.friend-room-active .touch-pause110,.friend-room-active #pause{display:none!important}
+.friend-video{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#121411;pointer-events:none;z-index:2}
+.friend-preview{width:96px;max-height:52px;display:block;object-fit:contain;margin-top:5px}
+.friend-room-active .matchbar108>span{display:none}.friend-sound{font-size:12px}
+.friend-share-help{padding:9px 11px;border-left:3px solid #dda254;background:#323527;color:#fff1cc;font-size:13px}
+.friend-room-button[hidden],.friend-wechat-guide[hidden]{display:none!important}
+.friend-wechat-guide{position:fixed;inset:0;z-index:120;background:#101710ed;display:flex;justify-content:flex-end;align-items:flex-start;padding:22px 18px;color:#fff3d5;font:15px/1.65 system-ui}
+.friend-wechat-guide div{width:min(330px,100%);padding-top:26px}
+.friend-wechat-guide div::before{content:"↗";position:absolute;top:2px;right:22px;font-size:38px;color:#ffcb70}
+.friend-wechat-guide strong{font-size:20px;color:#ffcb70}
+.friend-wechat-guide button{font:inherit;background:#d36541;color:#140f0c;border:1px solid #e5946e;border-radius:6px;padding:8px 14px}
+.friend-connection-notice[hidden],.friend-connection-notice button[hidden]{display:none!important}
+.friend-connection-notice{position:absolute;top:70px;left:50%;transform:translateX(-50%);z-index:5;max-width:90%;padding:7px 12px;border:1px solid #d0ae70;border-radius:6px;background:#19241dee;color:#fff3d7;text-align:center;font:700 13px/1.4 system-ui}
+.friend-connection-notice button{font:inherit;color:#161a11;background:#ebba6c;border:0;border-radius:4px;padding:5px 9px;margin-left:8px}
+.friend-latency187{font:11px system-ui;color:#cfddc6;white-space:nowrap;margin-right:auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.friend-latency187[hidden]{display:none!important}
+.friend-loading188{margin:10px 0;padding:10px 12px;border:1px solid #675d49;border-radius:5px;background:#18211b}
+.friend-loading188>div{display:flex;justify-content:space-between;gap:10px;color:#ffcf8f;font-size:13px}
+.friend-loading188 output{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:800}
+.friend-loading188 progress{display:block;width:100%;height:12px;margin:8px 0 5px;accent-color:#e79b55;border:0;border-radius:6px;overflow:hidden;background:#384338}
+.friend-loading188 progress::-webkit-progress-bar{background:#384338;border-radius:6px}
+.friend-loading188 progress::-webkit-progress-value{background:#e79b55;border-radius:6px;transition:width .2s linear}
+.friend-loading188 small{font-size:11px!important;margin-top:0!important}
